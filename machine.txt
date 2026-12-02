@@ -1,0 +1,5 @@
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   63G   82G  44% /
+               total        used        free      shared  buff/cache   available
+Mem:              15           0           9           0           6          14
+Swap:              2           0           2
